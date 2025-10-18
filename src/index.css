@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Baggrund uden theme() */
+body {
+  background: radial-gradient(
+      800px 480px at 75% -10%,
+      rgba(17, 181, 228, 0.06),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px 420px at 10% 110%,
+      rgba(122, 231, 199, 0.05),
+      transparent 60%
+    ),
+    #0b1220;
+  color: #e6ecf1;
+}
+
+/* Kort-stil (Tailwind @apply bruger dine custom farver) */
+.card {
+  @apply bg-surface/90 border border-line rounded-xl shadow-soft;
+}
+
+a,
+button {
+  transition: box-shadow 0.2s ease, transform 0.12s ease, opacity 0.2s ease;
+}
+a:hover,
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 1px rgba(17, 181, 228, 0.25),
+    0 4px 18px rgba(17, 181, 228, 0.12);
+}
